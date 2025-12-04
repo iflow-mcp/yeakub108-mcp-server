@@ -1,8 +1,11 @@
 {
-  "name": "mcp-server",
+  "name": "@iflow-mcp/yeakub108-mcp-server",
   "version": "2.0.1",
   "description": "MCP Server with three Windsurf Tools: Screenshot, Architect, and Code Review",
   "type": "module",
+  "bin": {
+    "yeakub108-mcp-server": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
     "start": "node build/index.js"
